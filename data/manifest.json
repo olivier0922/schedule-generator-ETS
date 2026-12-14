@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T17:14:49.505782",
+  "generated": "2026-12-14T18:50:40.266577",
   "semesters": [
     {
       "id": "A-2025",
@@ -444,19 +444,19 @@
       "semester": "H-2027",
       "program": "aer",
       "file": "H-2027_aer.csv",
-      "size": 23121
+      "size": 23151
     },
     {
       "semester": "H-2027",
       "program": "ctn",
       "file": "H-2027_ctn.csv",
-      "size": 29289
+      "size": 29315
     },
     {
       "semester": "H-2027",
       "program": "ele",
       "file": "H-2027_ele.csv",
-      "size": 30095
+      "size": 30121
     },
     {
       "semester": "H-2027",
@@ -468,13 +468,13 @@
       "semester": "H-2027",
       "program": "gpa",
       "file": "H-2027_gpa.csv",
-      "size": 27042
+      "size": 27068
     },
     {
       "semester": "H-2027",
       "program": "gti",
       "file": "H-2027_gti.csv",
-      "size": 31812
+      "size": 31838
     },
     {
       "semester": "H-2027",
@@ -486,13 +486,13 @@
       "semester": "H-2027",
       "program": "log",
       "file": "H-2027_log.csv",
-      "size": 32830
+      "size": 32856
     },
     {
       "semester": "H-2027",
       "program": "mec",
       "file": "H-2027_mec.csv",
-      "size": 31105
+      "size": 31161
     },
     {
       "semester": "H-2027",
