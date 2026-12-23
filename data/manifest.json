@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T09:57:49.266824",
+  "generated": "2026-12-23T09:44:44.539044",
   "semesters": [
     {
       "id": "A-2025",
@@ -456,7 +456,7 @@
       "semester": "H-2027",
       "program": "ele",
       "file": "H-2027_ele.csv",
-      "size": 30149
+      "size": 30155
     },
     {
       "semester": "H-2027",
